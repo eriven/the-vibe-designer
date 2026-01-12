@@ -1,0 +1,1117 @@
+[
+  {
+    "id": "obsidian-clean",
+    "name": "Obsidian Clean",
+    "description": "Ultra-clean dark interface with precise typography and subtle depth",
+    "useCase": [
+      "SaaS Dashboard",
+      "Developer Tools",
+      "Analytics Platform"
+    ],
+    "mood": [
+      "Professional",
+      "Technical",
+      "Focused"
+    ],
+    "mode": "dark",
+    "typography": "sans",
+    "font": {
+      "heading": "'Inter', sans-serif",
+      "body": "'Inter', sans-serif",
+      "google": "Inter:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a modern dark-mode interface with these specifications:\n\nCOLORS:\n- Background: Deep charcoal (#0A0A0B) with subtle noise texture\n- Surface: Elevated cards use #141416 with 1px border of rgba(255,255,255,0.06)\n- Primary accent: Electric blue (#3B82F6) for interactive elements\n- Text: Primary #FAFAFA, Secondary #71717A, Tertiary #3F3F46\n\nTYPOGRAPHY:\n- Font: Inter or SF Pro Display\n- Headings: Semi-bold, tight letter-spacing (-0.02em)\n- Body: Regular weight, 16px base, 1.6 line-height\n- Monospace elements: JetBrains Mono for code/data\n\nCOMPONENTS:\n- Cards: 12px border-radius, subtle shadow (0 4px 24px rgba(0,0,0,0.4))\n- Buttons: 8px radius, 40px height, smooth hover transitions (150ms ease)\n- Inputs: Ghost style with bottom border that animates on focus\n- Icons: 20px Lucide icons, 1.5px stroke weight\n\nSPACING:\n- Base unit: 4px\n- Section padding: 64px vertical, 24px horizontal\n- Card padding: 24px\n- Element gaps: 12px-16px\n\nINTERACTIONS:\n- Hover states: Subtle brightness increase (1.05)\n- Focus rings: 2px offset, primary color at 50% opacity\n- Transitions: 150ms ease-out for micro-interactions\n- Loading states: Skeleton with shimmer animation\n\nFILE STRUCTURE:\n- Use Next.js App Router with TypeScript\n- Tailwind CSS for styling\n- Create reusable components in /components\n- Use CSS variables for theming",
+      "figma": "OBSIDIAN CLEAN - Design Tokens\n\nCOLOR TOKENS:\n- $bg-primary: #0A0A0B\n- $bg-surface: #141416\n- $bg-elevated: #1C1C1E\n- $border-subtle: rgba(255,255,255,0.06)\n- $border-default: rgba(255,255,255,0.1)\n- $text-primary: #FAFAFA\n- $text-secondary: #71717A\n- $text-tertiary: #3F3F46\n- $accent-primary: #3B82F6\n- $accent-hover: #2563EB\n\nTYPOGRAPHY TOKENS:\n- $font-family: Inter, SF Pro Display, -apple-system\n- $font-heading-weight: 600\n- $font-body-weight: 400\n- $font-size-xs: 12px\n- $font-size-sm: 14px\n- $font-size-base: 16px\n- $font-size-lg: 18px\n- $font-size-xl: 20px\n- $font-size-2xl: 24px\n- $font-size-3xl: 30px\n- $line-height-tight: 1.2\n- $line-height-normal: 1.5\n- $line-height-relaxed: 1.6\n- $letter-spacing-tight: -0.02em\n\nSPACING TOKENS:\n- $space-1: 4px\n- $space-2: 8px\n- $space-3: 12px\n- $space-4: 16px\n- $space-6: 24px\n- $space-8: 32px\n- $space-12: 48px\n- $space-16: 64px\n\nRADIUS TOKENS:\n- $radius-sm: 4px\n- $radius-md: 8px\n- $radius-lg: 12px\n- $radius-xl: 16px\n- $radius-full: 9999px\n\nSHADOW TOKENS:\n- $shadow-sm: 0 1px 2px rgba(0,0,0,0.3)\n- $shadow-md: 0 4px 12px rgba(0,0,0,0.4)\n- $shadow-lg: 0 4px 24px rgba(0,0,0,0.4)\n\nCOMPONENT SPECS:\nButton Primary: height 40px, padding 0 16px, radius $radius-md, bg $accent-primary\nButton Secondary: height 40px, padding 0 16px, radius $radius-md, border 1px $border-default\nCard: padding 24px, radius $radius-lg, bg $bg-surface, border 1px $border-subtle\nInput: height 40px, padding 0 12px, radius $radius-md, border-bottom 1px $border-default"
+    },
+    "colors": {
+      "primary": "#3B82F6",
+      "secondary": "#6366F1",
+      "accent": "#8B5CF6",
+      "background": "#0A0A0B",
+      "foreground": "#FAFAFA"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #0A0A0B 0%, #1a1a2e 50%, #16213e 100%)"
+    },
+    "tags": [
+      "dark",
+      "minimal",
+      "saas",
+      "dashboard",
+      "professional"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Obsidian Clean:\n- Font: Inter or SF Pro Display\n- Headings: Semi-bold (600), tight letter-spacing (-0.02em)\n- Body: Regular (400), 16px base, 1.6 line-height\n- Clean, professional hierarchy",
+      "colors": "COLORS - Obsidian Clean:\n- Background: #0A0A0B (deep charcoal)\n- Surface: #141416 with subtle borders\n- Primary: #3B82F6 (electric blue)\n- Text: #FAFAFA / #71717A / #3F3F46",
+      "layout": "LAYOUT - Obsidian Clean:\n- 4px base unit grid\n- 12px border-radius cards\n- 24px card padding\n- 64px section spacing\n- Clean, organized structure"
+    }
+  },
+  {
+    "id": "raw-edge",
+    "name": "Raw Edge",
+    "description": "Bold shapes and shadows meet approachable rounded corners",
+    "useCase": [
+      "Creative Portfolio",
+      "Startup Landing",
+      "Product Launch"
+    ],
+    "mood": [
+      "Bold",
+      "Playful",
+      "Memorable"
+    ],
+    "mode": "light",
+    "typography": "display",
+    "font": {
+      "heading": "'Space Grotesk', sans-serif",
+      "body": "'Plus Jakarta Sans', sans-serif",
+      "google": "Space+Grotesk:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600"
+    },
+    "prompt": {
+      "cursor": "Design a neo-brutalist interface with softened edges:\n\nCOLORS:\n- Background: Warm off-white (#FFFBF5)\n- Primary surfaces: Pure white (#FFFFFF) with hard shadows\n- Accent 1: Vibrant coral (#FF6B6B)\n- Accent 2: Electric yellow (#FFE66D)\n- Accent 3: Deep navy (#2D3436)\n- Text: Near-black (#1A1A1A)\n\nTYPOGRAPHY:\n- Display: Space Grotesk or Clash Display, 800 weight\n- Body: Plus Jakarta Sans, 400-500 weight\n- Sizing: Large and bold - H1 at 72px+, generous line-heights\n\nCOMPONENTS:\n- Cards: 16px border-radius, 4px solid black border, offset shadow (8px 8px 0 #1A1A1A)\n- Buttons: Chunky (48-56px height), 12px radius, black border, shadow offset\n- On hover: Shadow increases to 12px offset with slight translate\n- Inputs: Thick 2px borders, 12px radius, no background\n\nLAYOUT:\n- Asymmetric grids with intentional imbalance\n- Generous whitespace (80px+ section gaps)\n- Overlapping elements for depth\n- Rotated elements (-2° to 3°) for playfulness\n\nINTERACTIONS:\n- Bouncy hover animations (scale 1.02, spring easing)\n- Shadow transitions on interaction\n- Playful cursor states\n- Micro-animations on scroll\n\nFILE STRUCTURE:\n- Use React/Next.js with Framer Motion for animations\n- Tailwind CSS with custom shadow utilities\n- Create playful, reusable button/card components",
+      "figma": "RAW EDGE - Design Tokens\n\nCOLOR TOKENS:\n- $bg-primary: #FFFBF5\n- $bg-surface: #FFFFFF\n- $accent-coral: #FF6B6B\n- $accent-yellow: #FFE66D\n- $accent-navy: #2D3436\n- $text-primary: #1A1A1A\n- $border-hard: #1A1A1A\n\nTYPOGRAPHY TOKENS:\n- $font-display: Space Grotesk, Clash Display\n- $font-body: Plus Jakarta Sans\n- $font-weight-bold: 700-800\n- $font-weight-body: 400-500\n- $font-size-hero: 72px+\n- $font-size-h1: 48px\n- $font-size-h2: 36px\n- $font-size-body: 18px\n- $line-height-display: 1.1\n- $line-height-body: 1.6\n\nSPACING TOKENS:\n- $space-section: 80px\n- $space-component: 32px\n- $space-element: 16px\n\nRADIUS TOKENS:\n- $radius-card: 16px\n- $radius-button: 12px\n- $radius-input: 12px\n\nSHADOW TOKENS:\n- $shadow-offset-sm: 4px 4px 0 #1A1A1A\n- $shadow-offset-md: 8px 8px 0 #1A1A1A\n- $shadow-offset-lg: 12px 12px 0 #1A1A1A\n\nCOMPONENT SPECS:\nButton: height 48-56px, border 4px solid $border-hard, shadow $shadow-offset-md\nCard: border 4px solid $border-hard, radius $radius-card, shadow $shadow-offset-md\nHover State: translate(-4px, -4px), shadow $shadow-offset-lg"
+    },
+    "colors": {
+      "primary": "#FF6B6B",
+      "secondary": "#FFE66D",
+      "accent": "#2D3436",
+      "background": "#FFFBF5",
+      "foreground": "#1A1A1A"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FFFBF5 0%, #FFE66D 50%, #FF6B6B 100%)"
+    },
+    "tags": [
+      "brutalism",
+      "bold",
+      "playful",
+      "startup",
+      "creative"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Raw Edge:\n- Display: Space Grotesk, 800 weight\n- Body: Plus Jakarta Sans, 400-500\n- Large, bold sizing (72px+ heroes)\n- High visual impact",
+      "colors": "COLORS - Raw Edge:\n- Background: #FFFBF5 (warm off-white)\n- Coral: #FF6B6B\n- Yellow: #FFE66D\n- Navy: #2D3436\n- Hard shadows in #1A1A1A",
+      "layout": "LAYOUT - Raw Edge:\n- Asymmetric grids\n- 16px radius with hard shadows\n- 8px offset shadows\n- Overlapping, rotated elements\n- Bold, playful structure"
+    }
+  },
+  {
+    "id": "frost-layer",
+    "name": "Frost Layer",
+    "description": "Sophisticated glassmorphism with deep, moody aesthetics",
+    "useCase": [
+      "Fintech App",
+      "Crypto Dashboard",
+      "Premium SaaS"
+    ],
+    "mood": [
+      "Luxurious",
+      "Modern",
+      "Sophisticated"
+    ],
+    "mode": "dark",
+    "typography": "sans",
+    "font": {
+      "heading": "'Outfit', sans-serif",
+      "body": "'Outfit', sans-serif",
+      "google": "Outfit:wght@300;400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a premium glassmorphic dark interface:\n\nCOLORS:\n- Background: Deep gradient (#0D0D0D to #1A1A2E)\n- Glass surfaces: rgba(255,255,255,0.03) with backdrop-blur(24px)\n- Borders: rgba(255,255,255,0.08) 1px\n- Primary accent: Soft violet (#A78BFA)\n- Secondary: Teal (#2DD4BF)\n- Text: #F8FAFC (primary), #94A3B8 (secondary)\n\nTYPOGRAPHY:\n- Font: Outfit or General Sans\n- Weights: 400 for body, 600 for headings\n- Letter-spacing: Slightly expanded for headings (+0.01em)\n\nCOMPONENTS:\n- Glass cards: 24px radius, multi-layer blur effect\n- Inner glow: inset 0 1px 0 rgba(255,255,255,0.1)\n- Buttons: Glass effect with gradient border on hover\n- Inputs: Transparent with glass effect on focus\n\nEFFECTS:\n- Subtle gradient orbs in background (blurred, animated)\n- Grain texture overlay at 3% opacity\n- Glow effects on accent elements\n- Smooth parallax on scroll\n\nANIMATIONS:\n- Fluid 300ms transitions\n- Subtle float animations on cards\n- Gradient shifts on hover\n- Staggered fade-in on load\n\nFILE STRUCTURE:\n- Next.js with backdrop-filter support\n- Custom glass utility classes\n- Animated gradient background component",
+      "figma": "FROST LAYER - Design Tokens\n\nCOLOR TOKENS:\n- $bg-gradient-start: #0D0D0D\n- $bg-gradient-end: #1A1A2E\n- $glass-surface: rgba(255,255,255,0.03)\n- $glass-border: rgba(255,255,255,0.08)\n- $glass-glow: rgba(255,255,255,0.1)\n- $accent-violet: #A78BFA\n- $accent-teal: #2DD4BF\n- $accent-pink: #F472B6\n- $text-primary: #F8FAFC\n- $text-secondary: #94A3B8\n\nEFFECT TOKENS:\n- $blur-glass: blur(24px)\n- $blur-orb: blur(100px)\n- $grain-opacity: 3%\n\nTYPOGRAPHY TOKENS:\n- $font-family: Outfit, General Sans\n- $font-weight-heading: 600\n- $font-weight-body: 400\n- $letter-spacing-heading: +0.01em\n\nRADIUS TOKENS:\n- $radius-glass: 24px\n- $radius-button: 12px\n\nSHADOW TOKENS:\n- $glow-violet: 0 0 40px rgba(167,139,250,0.3)\n- $glow-teal: 0 0 40px rgba(45,212,191,0.3)\n- $inner-glow: inset 0 1px 0 rgba(255,255,255,0.1)\n\nCOMPONENT SPECS:\nGlass Card: bg $glass-surface, backdrop-filter $blur-glass, border 1px $glass-border, radius $radius-glass\nGlass Button: bg $glass-surface, border gradient on hover, radius $radius-button"
+    },
+    "colors": {
+      "primary": "#A78BFA",
+      "secondary": "#2DD4BF",
+      "accent": "#F472B6",
+      "background": "#0D0D0D",
+      "foreground": "#F8FAFC"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #0D0D0D 0%, #1A1A2E 50%, #2D1B69 100%)"
+    },
+    "tags": [
+      "glass",
+      "dark",
+      "premium",
+      "fintech",
+      "crypto",
+      "luxurious"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Frost Layer:\n- Font: Outfit or General Sans\n- Weights: 400 body, 600 headings\n- Slightly expanded letter-spacing\n- Clean, modern feel",
+      "colors": "COLORS - Frost Layer:\n- Background: #0D0D0D → #1A1A2E gradient\n- Glass: rgba(255,255,255,0.03)\n- Violet: #A78BFA\n- Teal: #2DD4BF\n- Frosted, premium palette",
+      "layout": "LAYOUT - Frost Layer:\n- 24px radius glass cards\n- Backdrop blur effects\n- Gradient orbs in background\n- Floating, layered depth"
+    }
+  },
+  {
+    "id": "cotton-ui",
+    "name": "Cotton UI",
+    "description": "Warm, tactile design inspired by physical materials and print",
+    "useCase": [
+      "Editorial",
+      "Blog",
+      "Documentation",
+      "Reading App"
+    ],
+    "mood": [
+      "Warm",
+      "Readable",
+      "Trustworthy"
+    ],
+    "mode": "light",
+    "typography": "serif",
+    "font": {
+      "heading": "'Fraunces', serif",
+      "body": "'Source Serif 4', serif",
+      "google": "Fraunces:wght@400;600;700&family=Source+Serif+4:wght@400;500;600"
+    },
+    "prompt": {
+      "cursor": "Design a warm, editorial-style interface:\n\nCOLORS:\n- Background: Warm paper (#FAF9F6)\n- Cards: Cream white (#FEFDFB) with subtle paper texture\n- Primary: Deep terracotta (#C45C26)\n- Secondary: Forest green (#2D5A3D)\n- Text: Warm black (#1C1917), secondary #78716C\n\nTYPOGRAPHY:\n- Headings: Fraunces or Playfair Display, 600-700 weight\n- Body: Source Serif Pro or Lora, 18px, 1.8 line-height\n- UI elements: DM Sans for buttons and labels\n- Pull quotes: Italic, larger size, accent color\n\nCOMPONENTS:\n- Cards: 4px radius (subtle), light shadow with warm tint\n- Borders: Use warm grays, never pure black\n- Buttons: Understated, text-based with underline hover\n- Dividers: Decorative, using simple geometric patterns\n\nLAYOUT:\n- Single-column focus for reading (max 680px)\n- Generous margins (120px+ on desktop)\n- Pull quotes and callouts break the grid\n- Subtle drop caps for article starts\n\nDETAILS:\n- Subtle paper texture background\n- Warm shadow colors (rgba(28,25,23,0.08))\n- Decorative flourishes sparingly\n- High contrast for accessibility\n\nFILE STRUCTURE:\n- Use CSS custom properties for warm color palette\n- Create readable prose component\n- Implement pull quote and callout components",
+      "figma": "COTTON UI - Design Tokens\n\nCOLOR TOKENS:\n- $bg-paper: #FAF9F6\n- $bg-cream: #FEFDFB\n- $accent-terracotta: #C45C26\n- $accent-forest: #2D5A3D\n- $accent-brown: #8B5A2B\n- $text-primary: #1C1917\n- $text-secondary: #78716C\n- $border-warm: #E7E5E4\n\nTYPOGRAPHY TOKENS:\n- $font-display: Fraunces, Playfair Display\n- $font-body: Source Serif Pro, Lora\n- $font-ui: DM Sans\n- $font-size-body: 18px\n- $line-height-reading: 1.8\n- $font-weight-heading: 600-700\n- $max-width-prose: 680px\n\nSPACING TOKENS:\n- $margin-reading: 120px\n- $space-paragraph: 24px\n- $space-section: 64px\n\nRADIUS TOKENS:\n- $radius-subtle: 4px\n\nSHADOW TOKENS:\n- $shadow-warm: 0 2px 8px rgba(28,25,23,0.08)\n- $shadow-card: 0 4px 16px rgba(28,25,23,0.06)\n\nCOMPONENT SPECS:\nProse Container: max-width $max-width-prose, margin auto\nCard: bg $bg-cream, radius $radius-subtle, shadow $shadow-card\nButton: text-based, underline on hover, color $accent-terracotta"
+    },
+    "colors": {
+      "primary": "#C45C26",
+      "secondary": "#2D5A3D",
+      "accent": "#8B5A2B",
+      "background": "#FAF9F6",
+      "foreground": "#1C1917"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FAF9F6 0%, #F5E6D3 50%, #E8D5C4 100%)"
+    },
+    "tags": [
+      "editorial",
+      "warm",
+      "readable",
+      "blog",
+      "documentation"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Cotton UI:\n- Headings: Fraunces, 600-700 weight\n- Body: Source Serif, 18px, 1.8 line-height\n- Optimized for long-form reading\n- Elegant, editorial feel",
+      "colors": "COLORS - Cotton UI:\n- Background: #FAF9F6 (warm paper)\n- Terracotta: #C45C26\n- Forest: #2D5A3D\n- Warm blacks and grays\n- Cozy, trustworthy palette",
+      "layout": "LAYOUT - Cotton UI:\n- Single-column focus (680px max)\n- 120px+ margins\n- 4px subtle radius\n- Pull quotes break grid\n- Reading-optimized"
+    }
+  },
+  {
+    "id": "neon-console",
+    "name": "Neon Console",
+    "description": "Cyberpunk-inspired with glowing accents and monospace aesthetics",
+    "useCase": [
+      "Developer Portfolio",
+      "CLI Tool",
+      "Hacker News Clone"
+    ],
+    "mood": [
+      "Technical",
+      "Edgy",
+      "Futuristic"
+    ],
+    "mode": "dark",
+    "typography": "mono",
+    "font": {
+      "heading": "'JetBrains Mono', monospace",
+      "body": "'JetBrains Mono', monospace",
+      "google": "JetBrains+Mono:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a cyberpunk terminal-inspired interface:\n\nCOLORS:\n- Background: True black (#000000) or very dark (#050505)\n- Primary glow: Neon green (#00FF88)\n- Secondary: Cyan (#00D4FF)\n- Warning: Hot pink (#FF0080)\n- Text: Green-tinted white (#E0FFE0)\n- Dim text: #4A5568\n\nTYPOGRAPHY:\n- Primary: JetBrains Mono or Fira Code\n- All caps for headings with letter-spacing: 0.2em\n- Body: 14-16px, generous line-height\n- Use ASCII art for decorative elements\n\nCOMPONENTS:\n- Cards: No radius, 1px solid borders with glow\n- Buttons: Outlined, uppercase, with hover glow effect\n- Inputs: Minimal, just bottom border with cursor blink\n- Use > and _ characters as UI elements\n\nEFFECTS:\n- Text glow: 0 0 10px currentColor\n- Scanline overlay (subtle, animated)\n- CRT screen curve effect (optional)\n- Typing animation for key text\n\nINTERACTIONS:\n- Instant transitions (no smooth easing - feels digital)\n- Glitch effects on hover (subtle)\n- Terminal-style loading (dots or spinner)\n- Sound effects encouraged (click, type)\n\nLAYOUT:\n- Grid-based, almost spreadsheet-like\n- Dense information display\n- Fixed-width containers\n- Minimal padding, efficient use of space\n\nFILE STRUCTURE:\n- Use monospace throughout\n- Create terminal-style components\n- Implement glitch/typing animations",
+      "figma": "NEON CONSOLE - Design Tokens\n\nCOLOR TOKENS:\n- $bg-void: #000000\n- $bg-dark: #050505\n- $neon-green: #00FF88\n- $neon-cyan: #00D4FF\n- $neon-pink: #FF0080\n- $text-glow: #E0FFE0\n- $text-dim: #4A5568\n- $border-neon: currentColor\n\nEFFECT TOKENS:\n- $glow-sm: 0 0 5px currentColor\n- $glow-md: 0 0 10px currentColor\n- $glow-lg: 0 0 20px currentColor\n- $scanline-opacity: 5%\n\nTYPOGRAPHY TOKENS:\n- $font-mono: JetBrains Mono, Fira Code\n- $letter-spacing-wide: 0.2em\n- $font-size-terminal: 14px\n- $font-size-heading: 16px\n- $text-transform: uppercase\n\nRADIUS TOKENS:\n- $radius-none: 0px\n\nCOMPONENT SPECS:\nTerminal Card: bg $bg-void, border 1px $neon-green, box-shadow $glow-sm\nButton: border 1px currentColor, uppercase, hover glow $glow-md\nInput: border-bottom 1px $neon-green, bg transparent\nText Glow: text-shadow $glow-md"
+    },
+    "colors": {
+      "primary": "#00FF88",
+      "secondary": "#00D4FF",
+      "accent": "#FF0080",
+      "background": "#000000",
+      "foreground": "#E0FFE0"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #000000 0%, #001a0d 50%, #002211 100%)"
+    },
+    "tags": [
+      "terminal",
+      "cyberpunk",
+      "developer",
+      "monospace",
+      "neon"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Neon Console:\n- Font: JetBrains Mono throughout\n- All caps headings, 0.2em spacing\n- 14-16px body size\n- Terminal aesthetic",
+      "colors": "COLORS - Neon Console:\n- Background: #000000 (true black)\n- Neon green: #00FF88\n- Cyan: #00D4FF\n- Pink: #FF0080\n- Glowing, cyberpunk palette",
+      "layout": "LAYOUT - Neon Console:\n- No border radius (sharp)\n- 1px borders with glow\n- Dense, grid-based\n- Fixed-width containers\n- Minimal padding"
+    }
+  },
+  {
+    "id": "sakura-zen",
+    "name": "Sakura Zen",
+    "description": "Japanese-inspired minimalism with thoughtful negative space",
+    "useCase": [
+      "Meditation App",
+      "Wellness Platform",
+      "Portfolio"
+    ],
+    "mood": [
+      "Calm",
+      "Mindful",
+      "Elegant"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'Noto Serif JP', serif",
+      "body": "'Inter', sans-serif",
+      "google": "Noto+Serif+JP:wght@400;500;600&family=Inter:wght@300;400;500"
+    },
+    "prompt": {
+      "cursor": "Design a zen-inspired minimal interface:\n\nCOLORS:\n- Background: Soft warm white (#FAFAF8)\n- Surface: Pure white (#FFFFFF)\n- Primary: Charcoal ink (#2C2C2C)\n- Accent: Muted terracotta (#B85C38) - used sparingly\n- Secondary: Sage green (#7D8471)\n- Borders: Very light warm gray (#E8E6E1)\n\nTYPOGRAPHY:\n- Headings: Noto Serif JP or similar with Japanese aesthetic\n- Body: Inter with generous letter-spacing\n- Weights: Light (300) to Regular (400) only\n- Sizing: Understated, 14-16px body\n\nCOMPONENTS:\n- Cards: No visible borders or shadows, defined by space\n- Buttons: Ghost or text-only, underline on hover\n- Inputs: Minimal, thin bottom border only\n- Dividers: Thin and long, with breathing room\n\nLAYOUT:\n- Extreme whitespace - 40%+ of screen\n- Asymmetric balance\n- Single focal point per viewport\n- Vertical rhythm is paramount\n\nPRINCIPLES:\n- Ma (negative space) as a feature\n- Wabi-sabi - embrace imperfection\n- One accent color element per screen max\n- Smooth, slow animations (400ms+)\n\nDETAILS:\n- Subtle ink wash textures\n- Delicate line illustrations\n- Circular motifs (enso-inspired)\n- Seasonal color variations\n\nFILE STRUCTURE:\n- Minimalist component library\n- Focus on spacing utilities\n- Slow, intentional animations",
+      "figma": "SAKURA ZEN - Design Tokens\n\nCOLOR TOKENS:\n- $bg-soft: #FAFAF8\n- $bg-pure: #FFFFFF\n- $ink-primary: #2C2C2C\n- $accent-terracotta: #B85C38\n- $accent-sage: #7D8471\n- $border-light: #E8E6E1\n\nTYPOGRAPHY TOKENS:\n- $font-heading: Noto Serif JP\n- $font-body: Inter\n- $font-weight-light: 300\n- $font-weight-regular: 400\n- $font-size-body: 14-16px\n- $letter-spacing-body: +0.02em\n\nSPACING TOKENS:\n- $whitespace-ratio: 40%+\n- $space-breath: 80px\n- $space-element: 24px\n\nRADIUS TOKENS:\n- $radius-soft: 2px\n\nANIMATION TOKENS:\n- $duration-slow: 400ms\n- $easing-gentle: cubic-bezier(0.4, 0, 0.2, 1)\n\nCOMPONENT SPECS:\nCard: no border, no shadow, defined by whitespace\nButton: text-only, underline on hover\nInput: border-bottom 1px $border-light\nFocus: single accent element per view"
+    },
+    "colors": {
+      "primary": "#2C2C2C",
+      "secondary": "#7D8471",
+      "accent": "#B85C38",
+      "background": "#FAFAF8",
+      "foreground": "#2C2C2C"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FAFAF8 0%, #F0EDE8 50%, #E8E6E1 100%)"
+    },
+    "tags": [
+      "minimal",
+      "zen",
+      "calm",
+      "japanese",
+      "wellness"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Sakura Zen:\n- Headings: Noto Serif JP\n- Body: Inter, light weights only\n- 14-16px understated sizing\n- Japanese aesthetic",
+      "colors": "COLORS - Sakura Zen:\n- Background: #FAFAF8 (soft warm white)\n- Ink: #2C2C2C\n- Terracotta: #B85C38 (sparingly)\n- Sage: #7D8471\n- Calm, muted palette",
+      "layout": "LAYOUT - Sakura Zen:\n- 40%+ whitespace\n- No shadows or borders\n- Single focal point\n- Asymmetric balance\n- Breathing room"
+    }
+  },
+  {
+    "id": "tape-deck",
+    "name": "Tape Deck",
+    "description": "90s computing nostalgia meets modern usability",
+    "useCase": [
+      "Personal Site",
+      "Blog",
+      "Fun Projects"
+    ],
+    "mood": [
+      "Nostalgic",
+      "Fun",
+      "Unique"
+    ],
+    "mode": "light",
+    "typography": "mono",
+    "font": {
+      "heading": "'VT323', monospace",
+      "body": "'IBM Plex Mono', monospace",
+      "google": "VT323&family=IBM+Plex+Mono:wght@400;500;600"
+    },
+    "prompt": {
+      "cursor": "Design a retro-computing inspired interface:\n\nCOLORS:\n- Background: Classic gray (#C0C0C0) or teal (#008080)\n- Window background: White (#FFFFFF)\n- Primary: Navy blue (#000080)\n- Accent: Red (#FF0000), Yellow (#FFFF00)\n- 3D highlights: #DFDFDF (light), #808080 (dark)\n\nTYPOGRAPHY:\n- System fonts: Chicago, MS Sans Serif aesthetic\n- Or modern: VT323, Press Start 2P, or monospace\n- Pixelated edges where appropriate\n- ALL CAPS for window titles\n\nCOMPONENTS:\n- Windows: 2px raised borders (3D bevel effect)\n- Title bars: Gradient blue with centered text\n- Buttons: 3D raised effect, sunken on click\n- Scrollbars: Classic chunky style\n- Icons: 16x16 or 32x32 pixel art style\n\nEFFECTS:\n- Hard shadows (no blur, offset only)\n- Dithered gradients\n- Visible pixels/aliasing (intentional)\n- Star/sparkle cursor trail (optional)\n\nLAYOUT:\n- Overlapping windows aesthetic\n- Toolbar with icon buttons\n- Status bar at bottom\n- Visible grid lines in tables\n\nFUN ELEMENTS:\n- \"Under construction\" energy\n- Visitor counter vibes\n- Guestbook aesthetic\n- Marquee text (tastefully)\n\nFILE STRUCTURE:\n- Pixel-perfect border utilities\n- Window component with title bar\n- Retro button states (raised/sunken)",
+      "figma": "TAPE DECK - Design Tokens\n\nCOLOR TOKENS:\n- $bg-system: #C0C0C0\n- $bg-teal: #008080\n- $bg-window: #FFFFFF\n- $accent-navy: #000080\n- $accent-red: #FF0000\n- $accent-yellow: #FFFF00\n- $bevel-light: #DFDFDF\n- $bevel-dark: #808080\n\nTYPOGRAPHY TOKENS:\n- $font-system: VT323, Chicago\n- $font-mono: IBM Plex Mono\n- $text-transform: uppercase (titles)\n\nBORDER TOKENS:\n- $border-raised: 2px outset\n- $border-sunken: 2px inset\n- $border-window: 2px solid #808080\n\nCOMPONENT SPECS:\nWindow: border $border-raised, title bar gradient $accent-navy\nButton Raised: border 2px outset, bg $bg-system\nButton Sunken: border 2px inset (on click)\nScrollbar: width 16px, chunky style\nTitle Bar: bg gradient $accent-navy, text white centered"
+    },
+    "colors": {
+      "primary": "#000080",
+      "secondary": "#008080",
+      "accent": "#FF0000",
+      "background": "#C0C0C0",
+      "foreground": "#000000"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #C0C0C0 0%, #008080 50%, #000080 100%)"
+    },
+    "tags": [
+      "retro",
+      "90s",
+      "nostalgic",
+      "fun",
+      "pixel"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Tape Deck:\n- Display: VT323, pixel aesthetic\n- Body: IBM Plex Mono\n- ALL CAPS for titles\n- Retro computing feel",
+      "colors": "COLORS - Tape Deck:\n- Background: #C0C0C0 (classic gray)\n- Teal: #008080\n- Navy: #000080\n- Red/Yellow accents\n- 90s computing palette",
+      "layout": "LAYOUT - Tape Deck:\n- 3D bevel borders\n- Raised/sunken effects\n- Overlapping windows\n- Toolbar + status bar\n- Chunky scrollbars"
+    }
+  },
+  {
+    "id": "aurora-flow",
+    "name": "Aurora Flow",
+    "description": "Flowing gradients with modern mesh aesthetics",
+    "useCase": [
+      "Creative Agency",
+      "Music App",
+      "AI Product"
+    ],
+    "mood": [
+      "Dynamic",
+      "Creative",
+      "Modern"
+    ],
+    "mode": "dark",
+    "typography": "sans",
+    "font": {
+      "heading": "'Sora', sans-serif",
+      "body": "'Sora', sans-serif",
+      "google": "Sora:wght@300;400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a gradient-rich, aurora-inspired interface:\n\nCOLORS:\n- Background: Deep purple-black (#0F0720)\n- Gradient 1: #FF006E → #8338EC → #3A86FF\n- Gradient 2: #06D6A0 → #118AB2 → #073B4C\n- Surface: rgba(255,255,255,0.05) with blur\n- Text: White (#FFFFFF), secondary rgba(255,255,255,0.7)\n\nTYPOGRAPHY:\n- Font: Outfit or Sora\n- Bold weights for headings (700-800)\n- Clean and geometric\n- Gradient text for hero elements\n\nCOMPONENTS:\n- Cards: Frosted glass with gradient borders\n- Buttons: Gradient backgrounds, white text\n- Gradient border technique: background-clip for outline effect\n- Inputs: Dark with gradient focus ring\n\nGRADIENTS:\n- Use mesh gradients for backgrounds\n- Animated gradient shifts (slow, 10s+ duration)\n- Gradient text using background-clip\n- Radial gradients for glow effects\n\nEFFECTS:\n- Blur orbs floating in background\n- Noise texture overlay (5% opacity)\n- Gradient shadows (colored, not gray)\n- Smooth color transitions\n\nLAYOUT:\n- Bold, immersive hero sections\n- Cards float over gradient backgrounds\n- Generous sizing for impact\n- Centered, symmetrical layouts\n\nFILE STRUCTURE:\n- Animated gradient background component\n- Gradient text utility\n- Mesh gradient generator",
+      "figma": "AURORA FLOW - Design Tokens\n\nCOLOR TOKENS:\n- $bg-deep: #0F0720\n- $gradient-hot: #FF006E → #8338EC → #3A86FF\n- $gradient-cool: #06D6A0 → #118AB2 → #073B4C\n- $surface-glass: rgba(255,255,255,0.05)\n- $text-primary: #FFFFFF\n- $text-secondary: rgba(255,255,255,0.7)\n\nGRADIENT TOKENS:\n- $mesh-gradient: multi-point color mesh\n- $gradient-angle: 135deg\n- $gradient-animation: 10s ease infinite\n\nEFFECT TOKENS:\n- $blur-orb: blur(100px)\n- $noise-opacity: 5%\n- $glow-colored: 0 0 60px $accent\n\nTYPOGRAPHY TOKENS:\n- $font-family: Sora, Outfit\n- $font-weight-hero: 700-800\n- $gradient-text: background-clip text\n\nCOMPONENT SPECS:\nHero: full viewport, mesh gradient bg, centered content\nCard: glass surface, gradient border, backdrop blur\nButton: gradient fill, white text, glow on hover\nGradient Text: -webkit-background-clip: text"
+    },
+    "colors": {
+      "primary": "#8338EC",
+      "secondary": "#3A86FF",
+      "accent": "#FF006E",
+      "background": "#0F0720",
+      "foreground": "#FFFFFF"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #0F0720 0%, #3A1078 25%, #8338EC 50%, #3A86FF 75%, #06D6A0 100%)"
+    },
+    "tags": [
+      "gradient",
+      "aurora",
+      "creative",
+      "modern",
+      "colorful"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Aurora Flow:\n- Font: Sora, geometric\n- Bold headings (700-800)\n- Gradient text for heroes\n- Clean, modern feel",
+      "colors": "COLORS - Aurora Flow:\n- Background: #0F0720 (deep purple)\n- Gradient: Pink → Violet → Blue\n- Gradient: Teal → Blue → Dark\n- Vivid, dynamic palette",
+      "layout": "LAYOUT - Aurora Flow:\n- Mesh gradient backgrounds\n- Glass cards over gradients\n- Bold hero sections\n- Centered, symmetrical\n- Animated color shifts"
+    }
+  },
+  {
+    "id": "founder-stack",
+    "name": "Founder Stack",
+    "description": "Enterprise-ready design that's polished but not boring",
+    "useCase": [
+      "B2B SaaS",
+      "Enterprise Software",
+      "Business Platform"
+    ],
+    "mood": [
+      "Professional",
+      "Trustworthy",
+      "Efficient"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'Inter', sans-serif",
+      "body": "'Inter', sans-serif",
+      "google": "Inter:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a modern enterprise interface:\n\nCOLORS:\n- Background: Clean white (#FFFFFF)\n- Surface: Light gray (#F8FAFC) for contrast\n- Primary: Professional blue (#2563EB)\n- Secondary: Slate (#475569)\n- Success: Green (#10B981)\n- Warning: Amber (#F59E0B)\n- Error: Red (#EF4444)\n- Borders: #E2E8F0\n\nTYPOGRAPHY:\n- Font: Inter (Primary) - industry standard\n- Headings: 600 weight, #0F172A\n- Body: 400 weight, #334155, 16px\n- Small/labels: 500 weight, #64748B, 12-14px\n- Line-height: 1.5 for body, 1.2 for headings\n\nCOMPONENTS:\n- Cards: 8px radius, subtle shadow (0 1px 3px rgba(0,0,0,0.1))\n- Buttons: Primary filled, secondary outlined, 36-40px height\n- Tables: Zebra striping, sticky headers\n- Forms: Clear labels, helpful validation states\n- Modals: Centered, with overlay backdrop\n\nDATA DISPLAY:\n- Clear data tables with sorting indicators\n- Status badges with semantic colors\n- Progress indicators and charts\n- Metrics cards with trends\n\nPATTERNS:\n- Consistent 8px grid system\n- Clear visual hierarchy\n- Accessible contrast ratios (WCAG AA+)\n- Responsive breakpoints\n\nMICRO-INTERACTIONS:\n- Button hover: slight darken\n- Focus states: ring outline\n- Loading: skeleton screens\n- Toasts for feedback\n\nFILE STRUCTURE:\n- Design system with tokens\n- Reusable form components\n- Data table component\n- Toast notification system",
+      "figma": "FOUNDER STACK - Design Tokens\n\nCOLOR TOKENS:\n- $bg-white: #FFFFFF\n- $bg-gray: #F8FAFC\n- $primary: #2563EB\n- $primary-hover: #1D4ED8\n- $secondary: #475569\n- $success: #10B981\n- $warning: #F59E0B\n- $error: #EF4444\n- $text-heading: #0F172A\n- $text-body: #334155\n- $text-muted: #64748B\n- $border: #E2E8F0\n\nTYPOGRAPHY TOKENS:\n- $font-family: Inter\n- $font-weight-heading: 600\n- $font-weight-body: 400\n- $font-weight-label: 500\n- $font-size-xs: 12px\n- $font-size-sm: 14px\n- $font-size-base: 16px\n- $line-height-body: 1.5\n- $line-height-heading: 1.2\n\nSPACING TOKENS:\n- $grid-unit: 8px\n- $space-xs: 4px\n- $space-sm: 8px\n- $space-md: 16px\n- $space-lg: 24px\n- $space-xl: 32px\n\nRADIUS TOKENS:\n- $radius-sm: 4px\n- $radius-md: 8px\n- $radius-lg: 12px\n- $radius-full: 9999px\n\nSHADOW TOKENS:\n- $shadow-xs: 0 1px 2px rgba(0,0,0,0.05)\n- $shadow-sm: 0 1px 3px rgba(0,0,0,0.1)\n- $shadow-md: 0 4px 6px rgba(0,0,0,0.1)\n\nCOMPONENT SPECS:\nButton Primary: height 40px, bg $primary, radius $radius-md\nCard: padding 24px, radius $radius-md, shadow $shadow-sm\nTable Row: height 48px, border-bottom 1px $border\nBadge: padding 2px 8px, radius $radius-full"
+    },
+    "colors": {
+      "primary": "#2563EB",
+      "secondary": "#475569",
+      "accent": "#10B981",
+      "background": "#FFFFFF",
+      "foreground": "#0F172A"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FFFFFF 0%, #F1F5F9 50%, #E2E8F0 100%)"
+    },
+    "tags": [
+      "corporate",
+      "enterprise",
+      "b2b",
+      "professional",
+      "clean"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Founder Stack:\n- Font: Inter throughout\n- Headings: 600 weight\n- Body: 400 weight, 16px\n- Clear hierarchy",
+      "colors": "COLORS - Founder Stack:\n- Background: #FFFFFF (clean white)\n- Primary: #2563EB (professional blue)\n- Slate grays for text\n- Semantic status colors",
+      "layout": "LAYOUT - Founder Stack:\n- 8px grid system\n- 8px border radius\n- Subtle shadows\n- Clear data tables\n- Consistent spacing"
+    }
+  },
+  {
+    "id": "sugar-rush",
+    "name": "Sugar Rush",
+    "description": "Vibrant, playful design for consumer apps and fun products",
+    "useCase": [
+      "Consumer App",
+      "Gaming",
+      "Kids Platform",
+      "Social App"
+    ],
+    "mood": [
+      "Fun",
+      "Energetic",
+      "Youthful"
+    ],
+    "mode": "light",
+    "typography": "display",
+    "font": {
+      "heading": "'Fredoka', sans-serif",
+      "body": "'Nunito', sans-serif",
+      "google": "Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a vibrant, playful interface:\n\nCOLORS:\n- Background: Soft lavender (#F5F3FF) or mint (#F0FDF4)\n- Primary: Hot pink (#EC4899)\n- Secondary: Vibrant purple (#A855F7)\n- Tertiary: Electric blue (#3B82F6)\n- Accent: Sunny yellow (#FCD34D)\n- Surface: White with colored shadows\n\nTYPOGRAPHY:\n- Display: Fredoka One or Nunito\n- Body: Nunito Sans or Quicksand\n- Weights: Bold for headings, medium for body\n- Rounded letterforms preferred\n\nCOMPONENTS:\n- Cards: 20px+ border-radius, chunky colored shadows\n- Buttons: Pill-shaped, gradient fills, bouncy hover\n- Badges: Rounded pills with emoji integration\n- Inputs: Rounded, thick borders, fun placeholder text\n\nILLUSTRATIONS:\n- Blob shapes as backgrounds\n- Illustrated icons over line icons\n- Character mascots if appropriate\n- Confetti and celebration moments\n\nEFFECTS:\n- Colored shadows (not gray)\n- Gradient backgrounds on surfaces\n- Subtle patterns (dots, waves)\n- Floating animation on key elements\n\nINTERACTIONS:\n- Bouncy spring animations\n- Scale up on hover (1.05)\n- Wiggle effects for attention\n- Celebratory animations for success\n- Sound effects welcome\n\nLAYOUT:\n- Rounded containers throughout\n- Playful asymmetry\n- Large touch targets\n- Generous padding\n\nFILE STRUCTURE:\n- Bouncy animation utilities\n- Confetti celebration component\n- Playful button variants\n- Colorful shadow utilities",
+      "figma": "SUGAR RUSH - Design Tokens\n\nCOLOR TOKENS:\n- $bg-lavender: #F5F3FF\n- $bg-mint: #F0FDF4\n- $accent-pink: #EC4899\n- $accent-purple: #A855F7\n- $accent-blue: #3B82F6\n- $accent-yellow: #FCD34D\n- $shadow-pink: rgba(236,72,153,0.3)\n- $shadow-purple: rgba(168,85,247,0.3)\n\nTYPOGRAPHY TOKENS:\n- $font-display: Fredoka One\n- $font-body: Nunito Sans, Quicksand\n- $font-weight-heading: 700\n- $font-weight-body: 500\n- $border-radius-round: 20px+\n\nANIMATION TOKENS:\n- $spring-bounce: cubic-bezier(0.34, 1.56, 0.64, 1)\n- $hover-scale: 1.05\n- $wiggle: rotate(-3deg) → rotate(3deg)\n\nSHADOW TOKENS:\n- $shadow-playful: 0 8px 24px $shadow-pink\n- $shadow-float: 0 12px 32px rgba(0,0,0,0.15)\n\nCOMPONENT SPECS:\nButton: pill shape, gradient fill, bouncy hover scale\nCard: radius 20px+, colored shadow, generous padding\nBadge: pill with emoji, bright colors\nCelebration: confetti burst on success"
+    },
+    "colors": {
+      "primary": "#EC4899",
+      "secondary": "#A855F7",
+      "accent": "#FCD34D",
+      "background": "#F5F3FF",
+      "foreground": "#1F2937"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #F5F3FF 0%, #FCE7F3 33%, #FEF3C7 66%, #ECFDF5 100%)"
+    },
+    "tags": [
+      "playful",
+      "colorful",
+      "fun",
+      "consumer",
+      "youthful"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Sugar Rush:\n- Display: Fredoka One, rounded\n- Body: Nunito Sans\n- Bold, playful weights\n- Fun, youthful feel",
+      "colors": "COLORS - Sugar Rush:\n- Background: #F5F3FF (soft lavender)\n- Pink: #EC4899\n- Purple: #A855F7\n- Yellow: #FCD34D\n- Vibrant, candy palette",
+      "layout": "LAYOUT - Sugar Rush:\n- 20px+ border radius\n- Colored shadows\n- Bouncy animations\n- Pill-shaped buttons\n- Playful asymmetry"
+    }
+  },
+  {
+    "id": "polar-ink",
+    "name": "Polar Ink",
+    "description": "Pure black and white with maximum contrast and impact",
+    "useCase": [
+      "Portfolio",
+      "Magazine",
+      "Art Gallery",
+      "Fashion"
+    ],
+    "mood": [
+      "Bold",
+      "Artistic",
+      "High-Impact"
+    ],
+    "mode": "light",
+    "typography": "serif",
+    "font": {
+      "heading": "'Playfair Display', serif",
+      "body": "'Source Serif 4', serif",
+      "google": "Playfair+Display:wght@400;500;600;700;800;900&family=Source+Serif+4:wght@400;500"
+    },
+    "prompt": {
+      "cursor": "Design a stark monochrome interface:\n\nCOLORS:\n- Background: Pure white (#FFFFFF)\n- Text: Pure black (#000000)\n- Only grayscale: #F5F5F5, #E5E5E5, #737373, #262626\n- Single accent allowed: One color, used once per page max\n\nTYPOGRAPHY:\n- Headings: Playfair Display or Bodoni Moda\n- Extreme size contrast (H1: 80px+, body: 16px)\n- Mix weights dramatically (900 + 300)\n- Body: System serif or Source Serif\n- Tracking variations for effect\n\nCOMPONENTS:\n- Cards: Borderless, defined by typography\n- Buttons: Text-only with underline, or inverted (black bg, white text)\n- Dividers: 1px black lines, full width\n- Links: Underlined, no color change\n\nLAYOUT:\n- Bold editorial grids\n- Full-bleed images\n- Extreme whitespace\n- Single-column text (50-70ch max)\n- Overlapping text on images\n\nEFFECTS:\n- No shadows\n- No gradients\n- No rounded corners (or very subtle 2px)\n- High contrast only\n\nIMAGES:\n- Black and white photography\n- Duotone treatments\n- High contrast editing\n- Halftone effects for texture\n\nINTERACTIONS:\n- Instant state changes\n- Invert colors on hover\n- Underline animations\n- Minimal but impactful\n\nFILE STRUCTURE:\n- Typography-first components\n- Editorial grid system\n- Image treatment utilities",
+      "figma": "POLAR INK - Design Tokens\n\nCOLOR TOKENS:\n- $white: #FFFFFF\n- $black: #000000\n- $gray-100: #F5F5F5\n- $gray-200: #E5E5E5\n- $gray-500: #737373\n- $gray-900: #262626\n- $accent-single: (one color per page max)\n\nTYPOGRAPHY TOKENS:\n- $font-display: Playfair Display, Bodoni Moda\n- $font-body: Source Serif, system serif\n- $font-size-hero: 80px+\n- $font-size-body: 16px\n- $font-weight-bold: 900\n- $font-weight-light: 300\n- $max-width-text: 50-70ch\n\nSPACING TOKENS:\n- $whitespace-extreme: 120px+\n- $margin-full-bleed: 0\n\nRADIUS TOKENS:\n- $radius-none: 0px\n- $radius-subtle: 2px\n\nCOMPONENT SPECS:\nHeading: massive size, extreme weight contrast\nButton: text-only or inverted (black bg, white text)\nDivider: 1px solid $black, full width\nLink: underline, no color, animate underline\nCard: borderless, typography-defined"
+    },
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#737373",
+      "accent": "#000000",
+      "background": "#FFFFFF",
+      "foreground": "#000000"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FFFFFF 0%, #F5F5F5 50%, #E5E5E5 100%)"
+    },
+    "tags": [
+      "monochrome",
+      "minimal",
+      "editorial",
+      "artistic",
+      "high-contrast"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Polar Ink:\n- Display: Playfair Display, up to 900\n- Body: Source Serif, light weights\n- Extreme size contrast (80px+/16px)\n- Editorial impact",
+      "colors": "COLORS - Polar Ink:\n- Pure white: #FFFFFF\n- Pure black: #000000\n- Grayscale only\n- Single accent maximum\n- Maximum contrast",
+      "layout": "LAYOUT - Polar Ink:\n- No rounded corners\n- No shadows or gradients\n- Full-bleed images\n- Single-column text\n- Bold editorial grids"
+    }
+  },
+  {
+    "id": "moss-fern",
+    "name": "Moss & Fern",
+    "description": "Earth tones and natural shapes for eco-conscious brands",
+    "useCase": [
+      "Eco Brand",
+      "Wellness",
+      "Food & Beverage",
+      "Sustainability"
+    ],
+    "mood": [
+      "Natural",
+      "Trustworthy",
+      "Warm"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'DM Serif Display', serif",
+      "body": "'DM Sans', sans-serif",
+      "google": "DM+Serif+Display&family=DM+Sans:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design an organic, nature-inspired interface:\n\nCOLORS:\n- Background: Warm cream (#FBF9F3)\n- Surface: Soft sand (#F5F0E6)\n- Primary: Forest green (#2D5016)\n- Secondary: Terracotta (#B7552B)\n- Tertiary: Warm brown (#6B4423)\n- Accent: Sage (#A3B18A)\n- Text: Dark earth (#292524)\n\nTYPOGRAPHY:\n- Headings: DM Serif Display or Libre Baskerville\n- Body: DM Sans or Lato\n- Weights: Regular to Medium (avoid bold)\n- Organic letter-spacing\n\nCOMPONENTS:\n- Cards: Soft shadows, 12px radius, cream backgrounds\n- Buttons: Rounded, earthy fills, soft hover states\n- Inputs: Natural border colors, rounded\n- Badges: Leaf/organic shapes\n\nSHAPES:\n- Organic blob shapes\n- Wave dividers\n- Rounded, imperfect circles\n- Avoid sharp angles\n\nTEXTURES:\n- Paper/canvas textures\n- Subtle grain overlay\n- Watercolor washes\n- Hand-drawn line accents\n\nIMAGERY:\n- Nature photography\n- Botanical illustrations\n- Hand-drawn icons\n- Warm, golden lighting\n\nLAYOUT:\n- Flowing, non-rigid grids\n- Generous breathing room\n- Overlapping organic shapes\n- Natural focal points\n\nFILE STRUCTURE:\n- Organic shape components (blobs, waves)\n- Nature-inspired icon set\n- Texture overlay utilities",
+      "figma": "MOSS & FERN - Design Tokens\n\nCOLOR TOKENS:\n- $bg-cream: #FBF9F3\n- $bg-sand: #F5F0E6\n- $accent-forest: #2D5016\n- $accent-terracotta: #B7552B\n- $accent-brown: #6B4423\n- $accent-sage: #A3B18A\n- $text-earth: #292524\n\nTYPOGRAPHY TOKENS:\n- $font-heading: DM Serif Display, Libre Baskerville\n- $font-body: DM Sans, Lato\n- $font-weight-regular: 400\n- $font-weight-medium: 500\n\nRADIUS TOKENS:\n- $radius-organic: 12px\n- $radius-soft: 8px\n- $radius-pill: 9999px\n\nSHADOW TOKENS:\n- $shadow-soft: 0 4px 16px rgba(41,37,36,0.08)\n- $shadow-warm: 0 2px 8px rgba(107,68,35,0.1)\n\nTEXTURE TOKENS:\n- $grain-overlay: 3%\n- $paper-texture: subtle noise\n\nSHAPE TOKENS:\n- $blob-organic: fluid border-radius\n- $wave-divider: svg wave pattern\n\nCOMPONENT SPECS:\nCard: bg $bg-sand, radius $radius-organic, shadow $shadow-soft\nButton: bg $accent-forest, radius $radius-pill, text white\nBadge: organic leaf shape, bg $accent-sage"
+    },
+    "colors": {
+      "primary": "#2D5016",
+      "secondary": "#B7552B",
+      "accent": "#A3B18A",
+      "background": "#FBF9F3",
+      "foreground": "#292524"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FBF9F3 0%, #E8E4D9 25%, #A3B18A 50%, #2D5016 100%)"
+    },
+    "tags": [
+      "organic",
+      "nature",
+      "eco",
+      "warm",
+      "sustainable"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Moss & Fern:\n- Headings: DM Serif Display\n- Body: DM Sans\n- Regular to medium weights\n- Organic, natural feel",
+      "colors": "COLORS - Moss & Fern:\n- Background: #FBF9F3 (warm cream)\n- Forest: #2D5016\n- Terracotta: #B7552B\n- Sage: #A3B18A\n- Earth-toned palette",
+      "layout": "LAYOUT - Moss & Fern:\n- 12px organic radius\n- Soft, warm shadows\n- Blob/wave shapes\n- Flowing grids\n- Natural asymmetry"
+    }
+  },
+  {
+    "id": "midnight-luxe",
+    "name": "Midnight Luxe",
+    "description": "Opulent dark theme with gold accents for premium experiences",
+    "useCase": [
+      "Luxury E-commerce",
+      "Fine Dining",
+      "Premium Membership"
+    ],
+    "mood": [
+      "Elegant",
+      "Premium",
+      "Bold"
+    ],
+    "mode": "dark",
+    "typography": "serif",
+    "font": {
+      "heading": "'Cormorant Garamond', serif",
+      "body": "'Nunito Sans', sans-serif",
+      "google": "Cormorant+Garamond:wght@400;500;600;700&family=Nunito+Sans:wght@300;400;600"
+    },
+    "prompt": {
+      "cursor": "Design a luxurious dark premium interface with gold accents, elegant serif typography, and generous whitespace. Use deep blacks (#0C0A09) with gold (#D4AF37) highlights.",
+      "figma": "MIDNIGHT LUXE - Design Tokens: $bg: #0C0A09, $gold: #D4AF37, $font: Cormorant Garamond, $radius: 0"
+    },
+    "colors": {
+      "primary": "#D4AF37",
+      "secondary": "#B8860B",
+      "accent": "#E5C158",
+      "background": "#0C0A09",
+      "foreground": "#FAFAF9"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #0C0A09 0%, #1C1917 50%, #2D2A26 100%)"
+    },
+    "tags": [
+      "luxury",
+      "dark",
+      "premium",
+      "gold",
+      "elegant"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Midnight Luxe: Cormorant Garamond serif, light weights, expanded letter-spacing",
+      "colors": "COLORS - Midnight Luxe: #0C0A09 black, #D4AF37 gold, cream text",
+      "layout": "LAYOUT - Midnight Luxe: No radius, thin gold borders, generous whitespace"
+    }
+  },
+  {
+    "id": "ocean-breeze",
+    "name": "Ocean Breeze",
+    "description": "Calming coastal palette for travel and wellness brands",
+    "useCase": [
+      "Travel Platform",
+      "Wellness App",
+      "Resort Website"
+    ],
+    "mood": [
+      "Calm",
+      "Warm",
+      "Modern"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'Josefin Sans', sans-serif",
+      "body": "'Open Sans', sans-serif",
+      "google": "Josefin+Sans:wght@300;400;600;700&family=Open+Sans:wght@400;500;600"
+    },
+    "prompt": {
+      "cursor": "Design a calming ocean-inspired interface with seafoam backgrounds (#F0F9FA), ocean blue (#0891B2), and sandy accents.",
+      "figma": "OCEAN BREEZE - Design Tokens: $bg: #F0F9FA, $ocean: #0891B2, $sand: #D4A574, $radius: 16px"
+    },
+    "colors": {
+      "primary": "#0891B2",
+      "secondary": "#D4A574",
+      "accent": "#F4A261",
+      "background": "#F0F9FA",
+      "foreground": "#0F172A"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #F0F9FA 0%, #CFFAFE 50%, #0891B2 100%)"
+    },
+    "tags": [
+      "ocean",
+      "calm",
+      "travel",
+      "wellness",
+      "fresh"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Ocean Breeze: Josefin Sans light, Open Sans body, relaxed line-heights",
+      "colors": "COLORS - Ocean Breeze: #F0F9FA seafoam, #0891B2 ocean, #D4A574 sandy",
+      "layout": "LAYOUT - Ocean Breeze: 16px rounded cards, blue-tinted shadows, wave dividers"
+    }
+  },
+  {
+    "id": "pixel-perfect",
+    "name": "Pixel Perfect",
+    "description": "Sharp, precise design for data-driven applications",
+    "useCase": [
+      "Analytics Dashboard",
+      "Trading Platform",
+      "Data Visualization"
+    ],
+    "mood": [
+      "Technical",
+      "Professional",
+      "Minimal"
+    ],
+    "mode": "dark",
+    "typography": "mono",
+    "font": {
+      "heading": "'Space Mono', monospace",
+      "body": "'IBM Plex Sans', sans-serif",
+      "google": "Space+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;500;600"
+    },
+    "prompt": {
+      "cursor": "Design a precise data-focused dark interface with cyan (#06B6D4) and violet (#8B5CF6) accents, sharp 4px corners, and dense data display.",
+      "figma": "PIXEL PERFECT - Design Tokens: $bg: #09090B, $cyan: #06B6D4, $violet: #8B5CF6, $radius: 4px"
+    },
+    "colors": {
+      "primary": "#06B6D4",
+      "secondary": "#8B5CF6",
+      "accent": "#10B981",
+      "background": "#09090B",
+      "foreground": "#FAFAFA"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #09090B 0%, #18181B 50%, #1E1B4B 100%)"
+    },
+    "tags": [
+      "data",
+      "analytics",
+      "technical",
+      "dashboard",
+      "precise"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Pixel Perfect: Space Mono headings, IBM Plex Sans body, tabular figures",
+      "colors": "COLORS - Pixel Perfect: #09090B near-black, #06B6D4 cyan, #8B5CF6 violet",
+      "layout": "LAYOUT - Pixel Perfect: 4px sharp radius, no shadows, dense padding, data tables"
+    }
+  },
+  {
+    "id": "sunset-vibes",
+    "name": "Sunset Vibes",
+    "description": "Warm gradient-rich design for creative and lifestyle brands",
+    "useCase": [
+      "Music Platform",
+      "Lifestyle Blog",
+      "Creative Portfolio"
+    ],
+    "mood": [
+      "Creative",
+      "Warm",
+      "Bold"
+    ],
+    "mode": "dark",
+    "typography": "sans",
+    "font": {
+      "heading": "'DM Sans', sans-serif",
+      "body": "'DM Sans', sans-serif",
+      "google": "DM+Sans:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a warm gradient-rich interface with orange (#F97316) to pink (#EC4899) to purple (#A855F7) gradients on deep purple backgrounds.",
+      "figma": "SUNSET VIBES - Design Tokens: $bg: #1A0F1F, gradient: orange→pink→purple, $radius: 20px"
+    },
+    "colors": {
+      "primary": "#F97316",
+      "secondary": "#EC4899",
+      "accent": "#A855F7",
+      "background": "#1A0F1F",
+      "foreground": "#FEF7ED"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #1A0F1F 0%, #F97316 33%, #EC4899 66%, #A855F7 100%)"
+    },
+    "tags": [
+      "gradient",
+      "warm",
+      "creative",
+      "bold",
+      "lifestyle"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Sunset Vibes: DM Sans bold headings, large hero text, gradient text effects",
+      "colors": "COLORS - Sunset Vibes: #1A0F1F deep purple, #F97316 orange, #EC4899 pink, #A855F7 purple",
+      "layout": "LAYOUT - Sunset Vibes: 20px rounded, gradient borders, blur orbs, colored shadows"
+    }
+  },
+  {
+    "id": "healthcare-plus",
+    "name": "Healthcare Plus",
+    "description": "Trustworthy and accessible design for medical applications",
+    "useCase": [
+      "Medical App",
+      "Telehealth",
+      "Health Dashboard",
+      "Pharmacy"
+    ],
+    "mood": [
+      "Professional",
+      "Warm",
+      "Modern"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'Plus Jakarta Sans', sans-serif",
+      "body": "'Plus Jakarta Sans', sans-serif",
+      "google": "Plus+Jakarta+Sans:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a trustworthy healthcare interface with medical blue (#0284C7), clean white backgrounds, 44px touch targets, and WCAG AA+ accessibility.",
+      "figma": "HEALTHCARE PLUS - Design Tokens: $bg: #FFFFFF, $blue: #0284C7, $teal: #0D9488, touch-target: 44px"
+    },
+    "colors": {
+      "primary": "#0284C7",
+      "secondary": "#0D9488",
+      "accent": "#22C55E",
+      "background": "#FFFFFF",
+      "foreground": "#1E293B"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FFFFFF 0%, #F0F9FF 50%, #E0F2FE 100%)"
+    },
+    "tags": [
+      "healthcare",
+      "accessible",
+      "professional",
+      "medical",
+      "trustworthy"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Healthcare Plus: Plus Jakarta Sans, 16px minimum, clear labels",
+      "colors": "COLORS - Healthcare Plus: #FFFFFF white, #0284C7 medical blue, semantic status colors",
+      "layout": "LAYOUT - Healthcare Plus: 44px touch targets, 12px radius, accessible contrast, clear forms"
+    }
+  },
+  {
+    "id": "fintech-pro",
+    "name": "Fintech Pro",
+    "description": "Secure and sophisticated design for financial applications",
+    "useCase": [
+      "Banking App",
+      "Investment Platform",
+      "Payment Gateway"
+    ],
+    "mood": [
+      "Professional",
+      "Modern",
+      "Elegant"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'Inter', sans-serif",
+      "body": "'Inter', sans-serif",
+      "google": "Inter:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a secure fintech interface with deep indigo (#4F46E5), clean layouts, tabular number formatting, and trust-building security indicators.",
+      "figma": "FINTECH PRO - Design Tokens: $bg: #FAFAFA, $indigo: #4F46E5, tabular-nums, $radius: 8px"
+    },
+    "colors": {
+      "primary": "#4F46E5",
+      "secondary": "#475569",
+      "accent": "#059669",
+      "background": "#FAFAFA",
+      "foreground": "#111827"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FAFAFA 0%, #EEF2FF 50%, #E0E7FF 100%)"
+    },
+    "tags": [
+      "fintech",
+      "banking",
+      "professional",
+      "secure",
+      "modern"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Fintech Pro: Inter throughout, tabular figures, clear number formatting",
+      "colors": "COLORS - Fintech Pro: #FAFAFA off-white, #4F46E5 indigo, semantic transaction colors",
+      "layout": "LAYOUT - Fintech Pro: 8px radius, subtle shadows, sidebar nav, data tables"
+    }
+  },
+  {
+    "id": "gaming-zone",
+    "name": "Gaming Zone",
+    "description": "High-energy design for gaming and esports platforms",
+    "useCase": [
+      "Gaming Platform",
+      "Esports",
+      "Streaming",
+      "Game Store"
+    ],
+    "mood": [
+      "Bold",
+      "Technical",
+      "Playful"
+    ],
+    "mode": "dark",
+    "typography": "display",
+    "font": {
+      "heading": "'Rajdhani', sans-serif",
+      "body": "'Exo 2', sans-serif",
+      "google": "Rajdhani:wght@500;600;700&family=Exo+2:wght@400;500;600"
+    },
+    "prompt": {
+      "cursor": "Design a high-energy gaming interface with electric purple (#9333EA), cyber cyan (#22D3EE), glowing borders, and sharp 4px corners.",
+      "figma": "GAMING ZONE - Design Tokens: $bg: #0A0A0A, $purple: #9333EA, $cyan: #22D3EE, neon glows"
+    },
+    "colors": {
+      "primary": "#9333EA",
+      "secondary": "#22D3EE",
+      "accent": "#EF4444",
+      "background": "#0A0A0A",
+      "foreground": "#FFFFFF"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #0A0A0A 0%, #1A1625 33%, #9333EA 66%, #22D3EE 100%)"
+    },
+    "tags": [
+      "gaming",
+      "esports",
+      "bold",
+      "dark",
+      "energetic"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Gaming Zone: Rajdhani bold, Exo 2 body, all caps headings",
+      "colors": "COLORS - Gaming Zone: #0A0A0A dark, #9333EA purple, #22D3EE cyan, neon palette",
+      "layout": "LAYOUT - Gaming Zone: 4px sharp corners, glowing borders, dense layout, achievement badges"
+    }
+  },
+  {
+    "id": "edu-learn",
+    "name": "EduLearn",
+    "description": "Friendly and engaging design for educational platforms",
+    "useCase": [
+      "E-Learning",
+      "Online Courses",
+      "EdTech",
+      "School Portal"
+    ],
+    "mood": [
+      "Playful",
+      "Warm",
+      "Modern"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'Poppins', sans-serif",
+      "body": "'Nunito', sans-serif",
+      "google": "Poppins:wght@500;600;700&family=Nunito:wght@400;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a friendly educational interface with soft cream (#FFFBF5), friendly blue (#3B82F6), progress indicators, and achievement badges.",
+      "figma": "EDU LEARN - Design Tokens: $bg: #FFFBF5, $blue: #3B82F6, $orange: #F97316, gamification elements"
+    },
+    "colors": {
+      "primary": "#3B82F6",
+      "secondary": "#F97316",
+      "accent": "#8B5CF6",
+      "background": "#FFFBF5",
+      "foreground": "#1F2937"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FFFBF5 0%, #DBEAFE 50%, #FED7AA 100%)"
+    },
+    "tags": [
+      "education",
+      "learning",
+      "friendly",
+      "engaging",
+      "gamified"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - EduLearn: Poppins headings, Nunito body, friendly weights",
+      "colors": "COLORS - EduLearn: #FFFBF5 cream, #3B82F6 blue, #F97316 orange, engaging palette",
+      "layout": "LAYOUT - EduLearn: 16px rounded, colored shadows, progress bars, achievement badges"
+    }
+  },
+  {
+    "id": "social-wave",
+    "name": "Social Wave",
+    "description": "Vibrant and interactive design for social platforms",
+    "useCase": [
+      "Social Network",
+      "Community App",
+      "Forum",
+      "Dating App"
+    ],
+    "mood": [
+      "Playful",
+      "Modern",
+      "Bold"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'Manrope', sans-serif",
+      "body": "'Manrope', sans-serif",
+      "google": "Manrope:wght@400;500;600;700;800"
+    },
+    "prompt": {
+      "cursor": "Design a vibrant social interface with pink (#EC4899), purple (#A855F7), animated reactions, and story ring gradients.",
+      "figma": "SOCIAL WAVE - Design Tokens: $bg: #FFFFFF, $pink: #EC4899, $purple: #A855F7, reaction animations"
+    },
+    "colors": {
+      "primary": "#EC4899",
+      "secondary": "#A855F7",
+      "accent": "#3B82F6",
+      "background": "#FFFFFF",
+      "foreground": "#111827"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FFFFFF 0%, #FCE7F3 50%, #F3E8FF 100%)"
+    },
+    "tags": [
+      "social",
+      "vibrant",
+      "interactive",
+      "community",
+      "modern"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Social Wave: Manrope throughout, 800 for emphasis, variable sizing",
+      "colors": "COLORS - Social Wave: #FFFFFF white, #EC4899 pink, #A855F7 purple, social palette",
+      "layout": "LAYOUT - Social Wave: 20px radius, pill buttons, circular avatars, feed-based"
+    }
+  },
+  {
+    "id": "minimal-studio",
+    "name": "Minimal Studio",
+    "description": "Ultra-minimal design for creative professionals",
+    "useCase": [
+      "Design Portfolio",
+      "Photography",
+      "Architecture",
+      "Studio"
+    ],
+    "mood": [
+      "Minimal",
+      "Elegant",
+      "Professional"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'Space Grotesk', sans-serif",
+      "body": "'Space Grotesk', sans-serif",
+      "google": "Space+Grotesk:wght@300;400;500;600"
+    },
+    "prompt": {
+      "cursor": "Design an ultra-minimal interface with pure white (#FFFFFF), pure black (#000000) text, no shadows, no radius, and extreme whitespace.",
+      "figma": "MINIMAL STUDIO - Design Tokens: $bg: #FFFFFF, $text: #000000, no shadows, no radius"
+    },
+    "colors": {
+      "primary": "#000000",
+      "secondary": "#666666",
+      "accent": "#000000",
+      "background": "#FFFFFF",
+      "foreground": "#000000"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FFFFFF 0%, #FAFAFA 50%, #F5F5F5 100%)"
+    },
+    "tags": [
+      "minimal",
+      "studio",
+      "portfolio",
+      "elegant",
+      "professional"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Minimal Studio: Space Grotesk, light weights, tight letter-spacing",
+      "colors": "COLORS - Minimal Studio: Pure white and black only, monochrome",
+      "layout": "LAYOUT - Minimal Studio: No radius, no shadows, extreme whitespace, full-bleed images"
+    }
+  },
+  {
+    "id": "commerce-fresh",
+    "name": "Commerce Fresh",
+    "description": "Modern and conversion-focused e-commerce design",
+    "useCase": [
+      "Online Store",
+      "Marketplace",
+      "Product Catalog",
+      "Fashion"
+    ],
+    "mood": [
+      "Modern",
+      "Professional",
+      "Warm"
+    ],
+    "mode": "light",
+    "typography": "sans",
+    "font": {
+      "heading": "'DM Sans', sans-serif",
+      "body": "'DM Sans', sans-serif",
+      "google": "DM+Sans:wght@400;500;600;700"
+    },
+    "prompt": {
+      "cursor": "Design a modern e-commerce interface with action green (#059669) CTAs, product grids with hover quick-add, and trust badges.",
+      "figma": "COMMERCE FRESH - Design Tokens: $bg: #FFFFFF, $green: #059669, sale: #DC2626, $radius: 12px"
+    },
+    "colors": {
+      "primary": "#059669",
+      "secondary": "#78716C",
+      "accent": "#2563EB",
+      "background": "#FFFFFF",
+      "foreground": "#111827"
+    },
+    "preview": {
+      "gradient": "linear-gradient(135deg, #FFFFFF 0%, #F0FDF4 50%, #DCFCE7 100%)"
+    },
+    "tags": [
+      "ecommerce",
+      "shop",
+      "modern",
+      "conversion",
+      "clean"
+    ],
+    "remixParts": {
+      "typography": "TYPOGRAPHY - Commerce Fresh: DM Sans, bold prices, sale strikethrough",
+      "colors": "COLORS - Commerce Fresh: #FFFFFF white, #059669 action green, sale red, badge blue",
+      "layout": "LAYOUT - Commerce Fresh: 12px radius, product grids, hover quick-add, cart drawer"
+    }
+  }
+]
