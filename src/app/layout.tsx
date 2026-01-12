@@ -8,8 +8,11 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Vibe Designer | AI-Ready Design System Prompts",
+  title: "The Vibe Designer | AI-Ready Design System Prompts",
   description: "Curated design system prompts for AI assistants. Ship beautiful, consistent interfaces in minutes.",
+  icons: {
+    icon: "/favicon.svg",
+  },
 };
 
 export default function RootLayout({

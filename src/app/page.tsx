@@ -50,7 +50,7 @@ export default function Home() {
           <nav className="flex items-center justify-between mb-24">
             <div className="flex items-center gap-2.5">
               <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-orange-500 to-amber-500 shadow-lg shadow-orange-500/20" />
-              <span className="text-xl font-semibold tracking-tight text-stone-800">vibedesigner</span>
+              <span className="text-xl font-semibold tracking-tight text-stone-800">the vibe designer</span>
             </div>
             <div className="flex items-center gap-3">
               <button
@@ -61,12 +61,12 @@ export default function Home() {
                 <span>Remix</span>
               </button>
               <a
-                href="https://github.com"
+                href="https://x.com/0xRizzler"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-stone-500 hover:text-stone-800 transition-colors"
               >
-                GitHub
+                Twitter
               </a>
               <button
                 onClick={() => setCommandOpen(true)}
@@ -221,7 +221,7 @@ export default function Home() {
           <div className="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2.5">
               <div className="w-7 h-7 rounded-lg bg-gradient-to-br from-orange-500 to-amber-500" />
-              <span className="text-sm font-semibold text-stone-700">vibedesigner</span>
+              <span className="text-sm font-semibold text-stone-700">the vibe designer</span>
             </div>
             <p className="text-sm text-stone-400">
               Built with ♥ for the AI-powered future of design
